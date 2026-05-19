@@ -1,0 +1,22 @@
+.DS_Store
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Java / Maven
+backend/target/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+data-worker/.venv/
+data-worker/__pycache__/
+*.pyc
+
+# Environment files
+.env
+*.env
